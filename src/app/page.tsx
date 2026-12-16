@@ -606,7 +606,7 @@ export default function Home() {
           </div>
 
           <p className="text-xs text-white/35">
-            © {new Date().getFullYear()} MARIN STUDIOS. Todos los derechos reservados.
+            © 2026 MARIN STUDIOS. Todos los derechos reservados.
           </p>
 
           <p className="text-[10px] font-bold tracking-widest text-[#19B5A4]">
